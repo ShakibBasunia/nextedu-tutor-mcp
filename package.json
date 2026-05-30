@@ -1,0 +1,22 @@
+{
+  "name": "nextedu-tutor-mcp",
+  "version": "1.0.0",
+  "description": "MCP server for NextEdu — AI tutoring tools for Bangladeshi SSC/HSC students",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "express": "^4.18.2",
+    "zod": "^3.22.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "keywords": ["mcp", "nextedu", "education", "bangladesh", "ssc", "hsc", "ai-tutor"],
+  "author": "NextEdu Team",
+  "license": "MIT"
+}
